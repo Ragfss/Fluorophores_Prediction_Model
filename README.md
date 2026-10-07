@@ -7,6 +7,7 @@ Random Forest prediction of organic fluorophore photophysical properties from mo
 ## Contents
 
 - `URECA_models.ipynb` — single running notebook covering the full pipeline: setup & data loading, EDA, featurization + scaffold split, RF tuning, feature importance, error analysis, write-up.
+- `URECA_figures.ipynb` — figures for the write-up: target distributions, summary results, final feature set and out-of-fold predictions.
 - `chromophore_data.csv` — chromophore photophysics dataset (20,836 rows), SMILES + solvent + measured absorption max, emission max, extinction coefficient, and quantum yield.
 
 ## Targets
